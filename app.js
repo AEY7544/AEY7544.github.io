@@ -57,7 +57,7 @@
     ["out", "Web applications, networks, Active Directory"],
     ["cmd", "./status --now"],
     ["out", "Preparing for eCPPT, attacking AD on Hack The Box"],
-    ["out", "Available February 2027"]
+    ["out", "Available immediately"]
   ];
   const lineHtml = ([t, s]) => t === "cmd"
     ? `<span class="p">$</span> <span class="c">${esc(s)}</span>`

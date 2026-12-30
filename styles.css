@@ -69,6 +69,7 @@ button { font: inherit; color: inherit; }
   border-bottom: 1px solid transparent;
 }
 .nav.is-scrolled { background: rgba(15, 22, 38, .82); backdrop-filter: blur(14px); border-color: var(--line); padding-block: .7rem; }
+.nav .logo, .nav .btn-sm { white-space: nowrap; }
 .logo { display: flex; align-items: center; gap: .6rem; font-weight: 800; text-decoration: none; letter-spacing: -.01em; }
 .logo-mark { font-family: var(--mono); font-size: .85rem; color: var(--accent); background: rgba(90, 200, 250, .1); border: 1px solid rgba(90, 200, 250, .3); padding: .15rem .45rem; border-radius: 6px; }
 .nav nav { margin-left: auto; }
@@ -321,7 +322,7 @@ button { font: inherit; color: inherit; }
   .featured-certs { grid-template-columns: 1fr; }
   .skills { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 760px) {
+@media (max-width: 1060px) {
   .nav { gap: 1rem; }
   .nav nav { margin-left: 0; }
   .menu-btn { display: grid; gap: 5px; place-content: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; margin-left: .25rem; }
@@ -332,6 +333,8 @@ button { font: inherit; color: inherit; }
   .nav-links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: .75rem var(--pad) 1.25rem; background: rgba(15, 22, 38, .97); border-bottom: 1px solid var(--line); transform: translateY(-.5rem); opacity: 0; visibility: hidden; transition: all .25s var(--ease); }
   .nav-links.is-open { transform: none; opacity: 1; visibility: visible; }
   .nav-links a { padding: .75rem .5rem; font-size: 1rem; }
+}
+@media (max-width: 760px) {
   .stats { grid-template-columns: repeat(2, 1fr); }
   .stats li:nth-child(3) { border-left: 0; }
   .stats li:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -339,7 +342,6 @@ button { font: inherit; color: inherit; }
   .labs, .skills { grid-template-columns: 1fr; }
   .tabs { width: 100%; overflow-x: auto; scrollbar-width: none; }
   .tab { white-space: nowrap; flex-shrink: 0; }
-  .logo, .btn-sm { white-space: nowrap; }
   .search { width: 100%; }
   .term-body { font-size: .8rem; min-height: 15.5rem; }
   .modal-inner { padding: 1.75rem 1.4rem; }
